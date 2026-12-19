@@ -2012,6 +2012,7 @@
   function renderTab3() {
     const jh = calcJohari();
 if (!Array.isArray(jh.peers)) jh.peers = [];
+    if (!Array.isArray(jh.peers)) jh.peers = [];
 const openQuotes = jh.peers.filter(p => p.q1 || p.q2);
 
     document.getElementById('tab-3').innerHTML = `
