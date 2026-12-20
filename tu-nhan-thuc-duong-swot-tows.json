@@ -1,0 +1,473 @@
+{
+  "activeTab": 4,
+  "millerStep": "D",
+  "quizIndex": 11,
+  "profile": {
+    "name": "Lê Ngọc Minh Dương",
+    "school": "Học viện Ngoại giao – Kinh tế Quốc tế (năm cuối)",
+    "lang": "IELTS 7.5 (Speaking 8.0)",
+    "gpa4": "3.68",
+    "gpa10Ref": "8.81",
+    "rolePreset": "custom",
+    "targetRole": "Chuyên viên phân tích nghiên cứu thị trường ở nhánh agency ",
+    "evidences": [
+      "Dự án học thuật: Nghiên cứu thị trường và đề xuất chiến lược thâm nhập thị trường Ý cho sản phẩm vòi xịt vệ sinh (bidet) của Viglacera",
+      "Môn Tài chính Doanh nghiệp - Nghiên cứu tình hình tài chính của Tổng Công ty IDICO giai đoạn 2021–2025 và cập nhật báo cáo tài chính năm 2026 - 9.5 GK",
+      "Môn Phương pháp nghiên cứu khoa học kinh tế – Nghiên cứu tác động của tỷ giá hối đoái đến xuất khẩu gạo Việt Nam qua một số nước châu Á – 9.75 điểm cuối kỳ.",
+      "Môn Kinh tế phát triển – Điểm học phần 9.5/10 (A+); nghiên cứu mối quan hệ giữa HDI và tăng trưởng GDP – 10 điểm giữa kỳ.",
+      "Môn Nguyên lý kế toán – 9.9/10 (A+).",
+      "Môn Thương mại quốc tế – Điểm học phần 9.9/10 (A+); nghiên cứu lợi thế cạnh tranh của ngành thủy sản Việt Nam trên thị trường quốc tế và tại các quốc gia thành viên FTA – 9.5 điểm giữa kỳ.",
+      "Đạt giải Nghiên cứu Triển vọng tại Cuộc thi Nghiên cứu khoa học cấp Khoa Kinh tế.",
+      "Giải Nhất Cuộc thi Olympic Tiếng Anh toàn quốc lần thứ VII (2025), do Đoàn TNCS Hồ Chí Minh tổ chức.",
+      "Đầu tư quốc tế: 9.3/10"
+    ]
+  },
+  "competencies": [
+    {
+      "id": "c1",
+      "name": "Nghiên cứu thứ cấp & phân tích thị trường quốc tế",
+      "bloom": 5,
+      "dreyfus": 3,
+      "tBloom": 4,
+      "tDreyfus": 3,
+      "weight": 4,
+      "aiReplace": 4,
+      "evidence": "Viglacera (bidet tại Ý); Thương mại quốc tế 9.9/10 (thủy sản & FTA – 9.5 GK); Giải Nghiên cứu Triển vọng cấp Khoa"
+    },
+    {
+      "id": "c2",
+      "name": "Phân tích định lượng & phương pháp nghiên cứu kinh tế",
+      "bloom": 4,
+      "dreyfus": 3,
+      "tBloom": 4,
+      "tDreyfus": 3,
+      "weight": 4,
+      "aiReplace": 3,
+      "evidence": "Phương pháp NCKH kinh tế (tỷ giá & xuất khẩu gạo – 9.75 CK); Kinh tế phát triển 9.5/10 (HDI & GDP – 10 GK)"
+    },
+    {
+      "id": "c3",
+      "name": "Phân tích tài chính & dữ liệu doanh nghiệp",
+      "bloom": 4,
+      "dreyfus": 3,
+      "tBloom": 4,
+      "tDreyfus": 3,
+      "weight": 2,
+      "aiReplace": 4,
+      "evidence": "Tài chính Doanh nghiệp (IDICO 2021–2025 & cập nhật 2026 – 9.5 GK); Nguyên lý kế toán 9.9/10 (A+)"
+    },
+    {
+      "id": "c4",
+      "name": "Tiếng Anh học thuật, thuyết trình & khai thác báo cáo quốc tế",
+      "bloom": 5,
+      "dreyfus": 4,
+      "tBloom": 4,
+      "tDreyfus": 3,
+      "weight": 3,
+      "aiReplace": 3,
+      "evidence": "IELTS 7.5 (Speaking 8.0); Giải Nhất Olympic Tiếng Anh toàn quốc lần thứ VII (2025)"
+    },
+    {
+      "id": "c5",
+      "name": "Nghiên cứu sơ cấp & khai thác insight người tiêu dùng (Survey, IDI, Focus Group)",
+      "bloom": 2,
+      "dreyfus": 1,
+      "tBloom": 3,
+      "tDreyfus": 2,
+      "weight": 5,
+      "aiReplace": 2,
+      "evidence": "(Ghi: Chưa có dự án nghiên cứu sơ cấp thực tế)"
+    },
+    {
+      "id": "c6",
+      "name": "Công cụ xử lý & trực quan hóa dữ liệu nghiên cứu (SPSS/R/SQL, Power BI, Excel nâng cao)",
+      "bloom": 3,
+      "dreyfus": 2,
+      "tBloom": 4,
+      "tDreyfus": 3,
+      "weight": 4,
+      "aiReplace": 3,
+      "evidence": "Phương pháp NCKH kinh tế (9.75 CK); Tài chính Doanh nghiệp (9.5 GK)"
+    },
+    {
+      "id": "c7",
+      "name": "Kể chuyện bằng dữ liệu & đóng gói slide đề xuất cho khách hàng",
+      "bloom": 3,
+      "dreyfus": 2,
+      "tBloom": 4,
+      "tDreyfus": 3,
+      "weight": 5,
+      "aiReplace": 2,
+      "evidence": "Viglacera (bidet tại Ý); IDICO (2021–2025); IELTS Speaking 8.0"
+    }
+  ],
+  "miller": {
+    "initialSelected": [
+      "trach_nhiem",
+      "tu_chu",
+      "hoc_hoi",
+      "linh_hoat",
+      "chinh_xac"
+    ],
+    "answers": {
+      "q1": "a",
+      "q2": "a",
+      "q3": "a",
+      "q4": "a",
+      "q5": "a",
+      "q6": "b",
+      "q7": "a",
+      "q8": "a",
+      "q9": "a",
+      "q10": "b",
+      "q11": "a",
+      "q12": "a"
+    },
+    "behaviors": [
+      {
+        "action": "Chủ động lập bảng lịch trình và kiểm sổ sách định kỳ trước mỗi đợt cao điểm.",
+        "vals": [
+          "trach_nhiem",
+          "chinh_xac"
+        ]
+      },
+      {
+        "action": "Tự đọc báo cáo tài chính IDICO (2021–2025, cập nhật 2026) và đối chiếu chéo với đối thủ cùng ngành thay vì chỉ lấy tóm tắt.",
+        "vals": [
+          "hoc_hoi",
+          "chinh_xac"
+        ]
+      },
+      {
+        "action": "Phân công rõ đầu việc cho từng thành viên nhóm nghiên cứu Dự án Đầu tư Viglacera kèm hạn nội bộ.",
+        "vals": [
+          "cong_bang",
+          "trach_nhiem"
+        ]
+      },
+      {
+        "action": "Nghiên cứu thị trường và đề xuất chiến lược thâm nhập thị trường Ý cho sản phẩm vòi xịt vệ sinh (bidet) của Viglacera.",
+        "vals": [
+          "hoc_hoi",
+          "tu_chu"
+        ]
+      },
+      {
+        "action": "Thực hiện bài nghiên cứu tác động của tỷ giá hối đoái đến xuất khẩu gạo Việt Nam qua một số nước châu Á với yêu cầu kiểm soát dữ liệu chặt chẽ (đạt 9.75 cuối kỳ).",
+        "vals": [
+          "chinh_xac",
+          "trach_nhiem"
+        ]
+      }
+    ],
+    "lockedValues": [],
+    "defenseNote": "",
+    "iceberg": {
+      "surface": "Chủ động bám sát tiến độ, chuẩn bị kỹ tài liệu trước họp, hay đặt câu hỏi kiểm chứng số liệu.",
+      "attitudes": "Cảm thấy bất an khi mọi thứ mơ hồ hoặc thiếu kế hoạch; coi trọng sự rành mạch và tôn trọng cam kết."
+    }
+  },
+  "johari": {
+    "selfSelected": [
+      1,
+      20,
+      21,
+      2,
+      11,
+      4,
+      22
+    ],
+    "peers": [
+      {
+        "role": "Đồng đội dự án",
+        "adjs": [
+          1,
+          5,
+          14,
+          21,
+          6
+        ],
+        "q1": "đáng tin cậy",
+        "q2": "đừng ôm việc nữa nha"
+      },
+      {
+        "role": "Đồng đội dự án",
+        "adjs": [
+          19,
+          18,
+          11,
+          1,
+          10,
+          13
+        ],
+        "q1": "18",
+        "q2": ""
+      },
+      {
+        "role": "Đồng đội dự án",
+        "adjs": [
+          17,
+          15,
+          2,
+          7,
+          8,
+          11
+        ],
+        "q1": "",
+        "q2": ""
+      },
+      {
+        "role": "Đồng đội dự án",
+        "adjs": [
+          10,
+          7,
+          20,
+          1,
+          5,
+          4
+        ],
+        "q1": "sáng tạo",
+        "q2": ""
+      },
+      {
+        "role": "Đồng đội dự án",
+        "adjs": [
+          22,
+          21,
+          18,
+          5,
+          2,
+          19
+        ],
+        "q1": "5",
+        "q2": "22"
+      },
+      {
+        "role": "Đồng đội dự án",
+        "adjs": [
+          4,
+          5,
+          2,
+          22,
+          23,
+          20
+        ],
+        "q1": "5",
+        "q2": "23"
+      },
+      {
+        "role": "Đồng đội dự án",
+        "adjs": [
+          1,
+          2,
+          4,
+          11,
+          14,
+          22
+        ],
+        "q1": "14",
+        "q2": "22"
+      },
+      {
+        "role": "Người thân gia đình",
+        "adjs": [
+          1,
+          11,
+          8,
+          5,
+          15,
+          21
+        ],
+        "q1": "Siêu nhanh",
+        "q2": "Chạy dl"
+      },
+      {
+        "role": "Đồng đội dự án",
+        "adjs": [
+          1,
+          16,
+          21,
+          23,
+          24,
+          22
+        ],
+        "q1": "Mất kết nối",
+        "q2": "Cắn"
+      }
+    ]
+  },
+  "swot": {
+    "S": [
+      {
+        "id": "S1",
+        "text": "Tiếng Anh tốt, mạnh ở thuyết trình song ngữ và phản biện trực tiếp.",
+        "aiReplace": "Thấp",
+        "aiAugment": "Cao"
+      },
+      {
+        "id": "S2",
+        "text": "Kỷ luật vận hành, điều phối tiến độ và tổ chức công việc rõ ràng.",
+        "aiReplace": "Thấp",
+        "aiAugment": "Trung bình"
+      },
+      {
+        "id": "S3",
+        "text": "Nền tảng nghiên cứu thứ cấp, phân tích thị trường quốc tế và tư duy định lượng vững.",
+        "aiReplace": "Trung bình",
+        "aiAugment": "Cao"
+      },
+      {
+        "id": "S4",
+        "text": "[Johari – n=9] Vùng Mở: có trách nhiệm (6/9), điềm tĩnh (4/9), ngăn nắp (4/9), logic (3/9); Vùng Mù tích cực: đáng tin cậy (5/9), sáng tạo, kiên trì, thích ứng tốt, dẫn dắt tốt, chân thành (đều 2/9).",
+        "aiReplace": "Thấp",
+        "aiAugment": "Trung bình"
+      },
+      {
+        "id": "S5",
+        "text": "Đọc hiểu số liệu tài chính – kế toán và đối chiếu chéo dữ liệu gốc tốt.",
+        "aiReplace": "Trung bình",
+        "aiAugment": "Cao"
+      }
+    ],
+    "W": [
+      {
+        "id": "W1",
+        "text": "Chưa có quy trình chuẩn hóa để kiểm chứng nhanh (fact-check) đầu ra từ AI tạo sinh, tiềm ẩn rủi ro lọt ảo giác dữ liệu (hallucination) và nhận định sai lệch vào báo cáo.",
+        "aiReplace": "Thấp",
+        "aiAugment": "Cao"
+      },
+      {
+        "id": "W2",
+        "text": "Thiếu va chạm thực tế về xử lý xung đột mềm, quản trị kỳ vọng khách hàng và thương lượng tiến độ tại agency.",
+        "aiReplace": "Thấp",
+        "aiAugment": "Thấp"
+      },
+      {
+        "id": "W3",
+        "text": "Dễ ôm đồm, kiểm soát chi tiết hoặc vội chốt phương án sớm khi thành viên khác làm việc chậm hoặc lệch chuẩn.",
+        "aiReplace": "Thấp",
+        "aiAugment": "Thấp"
+      },
+      {
+        "id": "W4",
+        "text": "[Johari – n=9] Cần tiết chế: ôm đồm việc (4/9), ngại nhờ hỗ trợ (4/9), ấn tượng đầu lạnh lùng (2/9); Vùng Mù: cầu toàn (2/9), khó buông kiểm soát (2/9), khắt khe tiêu chuẩn (2/9).",
+        "aiReplace": "Thấp",
+        "aiAugment": "Thấp"
+      },
+      {
+        "id": "W5",
+        "text": "Thiếu kinh nghiệm nghiên cứu sơ cấp (Survey, IDI, Focus Group) và xử lý dữ liệu khảo sát/dashboard động.",
+        "aiReplace": "Thấp",
+        "aiAugment": "Cao"
+      },
+      {
+        "id": "W6",
+        "text": "Quen viết báo cáo học thuật dài, chưa thạo nén insight thành slide đề xuất (Data Storytelling) ngắn gọn theo brief.",
+        "aiReplace": "Thấp",
+        "aiAugment": "Cao"
+      }
+    ],
+    "O": [
+      {
+        "id": "O1",
+        "text": "Hệ sinh thái AI và học liệu mở giúp rút ngắn đáng kể thời gian tự học các kỹ năng nghiên cứu cốt lõi (SPSS, Power BI, thiết kế khảo sát, làm slide)."
+      },
+      {
+        "id": "O2",
+        "text": "AI rút ngắn khâu desk research và tổng hợp, nên agency kỳ vọng analyst dành nhiều thời gian hơn cho phân tích và kiến giải insight."
+      },
+      {
+        "id": "O3",
+        "text": "Dữ liệu mở và công cụ AI cho phép ứng viên tự dựng dự án nghiên cứu hoàn chỉnh (bảng hỏi, dashboard, deck) để chứng minh năng lực khi chưa có kinh nghiệm chính thức."
+      },
+      {
+        "id": "O4",
+        "text": "Nhu cầu tuyển analyst vừa có nền tảng dữ liệu vừa dùng được AI tăng lên; 33% nhà tuyển dụng trong ngành ưu tiên khả năng làm chủ AI hơn số năm kinh nghiệm (WEF, 2026)."
+      }
+    ],
+    "T": [
+      {
+        "id": "T1",
+        "text": "Agency giao các việc sơ cấp (tóm tắt, tổng hợp thô) cho AI nên có thể nâng chuẩn đầu vào ở vị trí junior; thất nghiệp nhóm 15–24 tuổi đã ở mức 9,04% (Báo Nhân Dân, 2026a)."
+      },
+      {
+        "id": "T2",
+        "text": "Dữ liệu do AI tạo ra và bot trả lời khảo sát ngày càng khó tin cậy, khiến khách hàng đòi hỏi quy trình kiểm chứng chặt hơn."
+      },
+      {
+        "id": "T3",
+        "text": "Ứng viên đồng loạt dùng AI làm CV và bài test nên hồ sơ dễ trở nên giống nhau, khó phân biệt năng lực thật."
+      },
+      {
+        "id": "T4",
+        "text": "Luật Bảo vệ dữ liệu cá nhân có hiệu lực từ ngày 01/01/2026 và phạm vi áp dụng mở rộng cả tổ chức nước ngoài có hoạt động liên quan đến công dân Việt Nam. Dữ liệu khảo sát chứa thông tin người trả lời nên agency phải tuân thủ chặt hơn, và analyst mới là người dễ vi phạm nhất nếu thiếu nhận thức."
+      }
+    ]
+  },
+  "tows": [
+    {
+      "id": "tw1",
+      "type": "SO",
+      "combo": "S3 + O2",
+      "action": "Dùng AI rút ngắn khâu desk research và tổng hợp tài liệu ngoại văn để dành thời gian cho phân tích thị trường sâu và kiến giải insight theo đúng kỳ vọng của agency.",
+      "kpi": "2 báo cáo phân tích thị trường có ứng dụng AI (giảm ≥ 40% thời gian tổng hợp thô)",
+      "horizon": "Quý 1–2"
+    },
+    {
+      "id": "tw2",
+      "type": "SO",
+      "combo": "S1 + O4",
+      "action": "Đóng gói thế mạnh thuyết trình song ngữ, phản biện trực tiếp, tư duy số liệu và năng lực dùng AI thành portfolio ứng tuyển vị trí Junior Market Research Analyst tại agency.",
+      "kpi": "1 portfolio song ngữ chuẩn agency (≥ 2 case study) + tối thiểu 3 vòng phỏng vấn/bài test",
+      "horizon": "Quý 3–4"
+    },
+    {
+      "id": "tw3",
+      "type": "WO",
+      "combo": "W5 + O1",
+      "action": "Khai thác hệ sinh thái AI và học liệu mở để tự học nhanh nghiên cứu sơ cấp (thiết kế Survey, IDI, Focus Group) và thực hành SPSS hoặc Power BI.",
+      "kpi": "Hoàn thành 1 lộ trình thực hành nghiên cứu sơ cấp & công cụ + tự dựng 1 dashboard khảo sát động",
+      "horizon": "Quý 1–2"
+    },
+    {
+      "id": "tw4",
+      "type": "WO",
+      "combo": "W6 + O3",
+      "action": "Tận dụng dữ liệu mở và công cụ AI để tự dựng dự án nghiên cứu hoàn chỉnh (bảng hỏi, dashboard, deck 12–15 slide), rèn Data Storytelling chứng minh năng lực thực chiến.",
+      "kpi": "2 bộ dự án giả lập trọn gói được góp ý bởi giảng viên hoặc người làm nghề",
+      "horizon": "Quý 3–4"
+    },
+    {
+      "id": "tw5",
+      "type": "ST",
+      "combo": "S5 + T2",
+      "action": "Phát huy thói quen đối chiếu chéo số liệu gốc để rà soát dữ liệu do AI tạo ra và lọc bỏ phản hồi bot trong khảo sát, đáp ứng yêu cầu kiểm chứng chặt từ khách hàng.",
+      "kpi": "100% số liệu/trích dẫn gắn nguồn gốc kiểm chứng + bộ quy tắc lọc bot và dữ liệu bất thường",
+      "horizon": "Cả năm"
+    },
+    {
+      "id": "tw6",
+      "type": "ST",
+      "combo": "S1 + T3",
+      "action": "Tạo khác biệt trước làn sóng CV và bài test làm bằng AI đại trà bằng năng lực thuyết trình case study trực tiếp, phản biện song ngữ và kỷ luật vận hành (S2).",
+      "kpi": "Chủ trì điều phối và trực tiếp thuyết trình phản biện tối thiểu 2 dự án nhóm hoặc bài test/case study thực tế",
+      "horizon": "Quý 3–4"
+    },
+    {
+      "id": "tw7",
+      "type": "WT",
+      "combo": "W1 + T4",
+      "action": "Xây dựng SOP sử dụng AI an toàn gồm checklist fact-check (chặn ảo giác dữ liệu) và quy tắc ẩn danh hóa thông tin người trả lời theo Luật Bảo vệ dữ liệu cá nhân (hiệu lực 01/01/2026).",
+      "kpi": "1 bộ SOP AI & bảo mật dữ liệu khảo sát, áp dụng cho 100% dự án từ cuối Quý 2",
+      "horizon": "Quý 1–2"
+    },
+    {
+      "id": "tw8",
+      "type": "WT",
+      "combo": "W3 + T1",
+      "action": "Giảm ôm đồm, cầu toàn (W4) và bù khoảng trống va chạm agency (W2) bằng cách giao việc kèm tiêu chí rõ, luyện phối hợp – thương lượng tiến độ để đáp ứng chuẩn junior mới.",
+      "kpi": "Nhật ký phản tư ≥ 6 tình huống giao việc/thương lượng tiến độ (mỗi dự án chủ động giao việc và xin góp ý ≥ 1 lần)",
+      "horizon": "Quý 3–4"
+    }
+  ]
+}
